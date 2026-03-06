@@ -1,0 +1,2 @@
+## About
+I am a self-driven Java Developer and a passionate advocate of Java enterprise software development and open source technologies. I have been digging in deep into solid computer science theory, with competencies in data structures and algorithms, and broad programming knowledge base. I have been working with Java SE, Java EE for many years, from architecture to design to implementation, and JavaScript to create beautiful functional web applications. If you have an offer, opportunity, or introduction that might make my life more interesting, please email me.
